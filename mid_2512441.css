@@ -1,0 +1,15 @@
+header{
+    text-align: center; font-family: 'Times New Roman', Times, serif; background-color: lightblue;
+}
+table{
+    font-family: 'Times New Roman', Times, serif; border: 5px solid black; border-radius: 1px; margin: 1px;
+}
+th,td{
+    border: 2px solid black; padding: 1px; text-align: center;
+}
+footer{
+    text-align: center; color: gray; font-size: small;
+}
+a{
+  color:brown;
+}
